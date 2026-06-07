@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Confirm Example</title>
+</head>
+<body>
+
+<h2>Course Registration</h2>
+
+<button onclick="registerCourse()">
+    Join Course
+</button>
+
+<script>
+function registerCourse(){
+
+    let result =
+    confirm("Do you want to join the Web Development course?");
+
+    if(result){
+//         let student = prompt("Enter your name:");
+
+// let course = prompt("Enter your course:");
+
+// alert(
+// "Hello " + student +
+// "! Welcome to the " +
+// course + " class at First Bridge Academy."
+// );
+//         alert("Registration Successful!");
+//     }
+    else{
+        alert("Maybe next time.");
+    }
+
+}
+</script>
+
+</body>
+</html>
